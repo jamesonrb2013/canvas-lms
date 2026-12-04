@@ -1,0 +1,29 @@
+{
+  "name": "OKG Academy",
+  "tagline": "Learn. Lead. Grow.",
+  "colors": {
+    "primary": "#4F8FEF",
+    "primaryHover": "#3978D5",
+    "navBackground": "#101827",
+    "navText": "#EAF1FC",
+    "navActive": "#243B5B",
+    "text": "#17243A",
+    "muted": "#65758B",
+    "surface": "#FFFFFF",
+    "surfaceSubtle": "#F4F7FB",
+    "border": "#DFE7F1",
+    "success": "#16865B",
+    "warning": "#B7791F"
+  },
+  "canvasThemeEditor": {
+    "ic-brand-primary": "#4F8FEF",
+    "ic-brand-font-color-dark": "#17243A",
+    "ic-link-color": "#3978D5",
+    "ic-brand-button--primary-bgd": "#3978D5",
+    "ic-brand-button--primary-text": "#FFFFFF",
+    "ic-brand-global-nav-bgd": "#101827",
+    "ic-brand-global-nav-ic-icon-svg-fill": "#A9B7CC",
+    "ic-brand-global-nav-ic-icon-svg-fill--active": "#FFFFFF",
+    "ic-brand-global-nav-menu-item__text-color": "#EAF1FC"
+  }
+}
