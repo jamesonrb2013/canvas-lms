@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-labelledby="title desc">
+  <title id="title">OKG Academy</title>
+  <desc id="desc">A blue open-book and rising-star symbol beside OKG Academy wordmark.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8FC5FF"/>
+      <stop offset="1" stop-color="#3978D5"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="144" height="144" rx="34" fill="#101827"/>
+  <path d="M34 55c23-9 42-5 56 7v57c-16-12-34-15-56-7z" fill="none" stroke="url(#g)" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M126 55c-23-9-42-5-56 7v57c16-12 34-15 56-7z" fill="none" stroke="url(#g)" stroke-width="9" stroke-linejoin="round"/>
+  <path d="m80 28 6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="#8FC5FF"/>
+  <text x="180" y="83" fill="#101827" font-family="Inter,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-2">OKG</text>
+  <text x="184" y="124" fill="#3978D5" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="5">ACADEMY</text>
+</svg>
