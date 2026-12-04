@@ -1,0 +1,62 @@
+/*
+ * OKG Academy - Canvas Theme Editor stylesheet starter
+ * Keep Canvas functionality and semantic structure intact.
+ * Review this file against each Canvas upgrade before applying it.
+ */
+:root {
+  --okg-midnight: #101827;
+  --okg-navy: #17243a;
+  --okg-blue: #4f8fef;
+  --okg-blue-hover: #3978d5;
+  --okg-sky: #8fc5ff;
+  --okg-text: #17243a;
+  --okg-muted: #65758b;
+  --okg-border: #dfe7f1;
+  --okg-surface: #ffffff;
+  --okg-subtle: #f4f7fb;
+}
+
+/* Brand colors are also configured through Canvas Theme Editor variables. */
+.ic-app-header {
+  box-shadow: 0 2px 14px rgba(16, 24, 39, 0.08);
+}
+
+.ic-app-header__main-navigation {
+  background-color: var(--okg-midnight);
+}
+
+.ic-app-header__menu-list-link,
+.ic-app-header__logomark {
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.ic-app-header__menu-list-link:hover,
+.ic-app-header__menu-list-link:focus-visible {
+  background-color: #243b5b;
+}
+
+.Button--primary,
+.Button--primary:hover,
+.Button--primary:focus {
+  background-color: var(--okg-blue-hover);
+  border-color: var(--okg-blue-hover);
+}
+
+a {
+  text-underline-offset: 0.16em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--okg-sky);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
